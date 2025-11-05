@@ -1,0 +1,8 @@
+{
+    "gmail_user": "your-email@gmail.com",
+    "gmail_password": "your-app-password",
+    "recipient_email": "admin@company.com",
+    "interval_hours": 24,
+    "company_name": "Công ty ABC",
+    "google_geolocation_api_key": "YOUR_GOOGLE_API_KEY"
+}

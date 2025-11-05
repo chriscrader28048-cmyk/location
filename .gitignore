@@ -1,0 +1,41 @@
+# Configuration files (contains sensitive data)
+config.json
+
+# Log files
+*.log
+tracker.log
+
+# Test output
+test_output.json
+test_output_advanced.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# PyInstaller
+*.spec
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
